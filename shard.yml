@@ -1,0 +1,10 @@
+name: ara4599
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Tabletop Atlas — trilingual catalog of the 99 ARA 45xx Board Games, RPG & Analog Games agents with search and theme/role filters (ARA 4599, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4599:
+    main: src/main.cr
