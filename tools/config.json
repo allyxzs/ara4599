@@ -1,0 +1,33 @@
+{
+ "n": 4599,
+ "name": "Tabletop Atlas",
+ "function": "trilingual catalog of the 99 ARA 45xx Board Games, RPG & Analog Games agents with search and theme/role filters",
+ "palette": "#ffd166",
+ "layout": "bench",
+ "port": 45990,
+ "defaults": [
+  99.0,
+  99.0,
+  20.0,
+  5.0
+ ],
+ "result": [
+  0.0,
+  0.0,
+  99.0,
+  100.0
+ ],
+ "inputs": [
+  "Agents in the catalog",
+  "Agents catalogued",
+  "Agents reviewed per pass",
+  "Review passes planned"
+ ],
+ "outputs": [
+  "Agents still to catalogue",
+  "Needed per pass",
+  "Projected catalogued",
+  "Catalogued share (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"24\" width=\"72\" height=\"72\" rx=\"10\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"6\"/><path d=\"M24 48 H96 M24 72 H96 M48 24 V96 M72 24 V96\" stroke=\"#ffd166\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"60\" r=\"9\" fill=\"#ffd166\"/><circle cx=\"36\" cy=\"36\" r=\"6\" fill=\"#ffd166\"/><circle cx=\"84\" cy=\"84\" r=\"6\" fill=\"#ffd166\"/></svg>"
+}
